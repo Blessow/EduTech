@@ -1,0 +1,25 @@
+:root {
+  --bg-app: #f8fafc;
+  --bg-panel: #ffffff;
+  --bg-input: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --border: #e2e8f0;
+  --brand-color: #3b82f6;
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+body { margin: 0; font-family: sans-serif; background: var(--bg-app); color: var(--text-primary); height: 100vh; overflow: hidden; }
+.app-container { display: flex; flex-direction: column; height: 100vh; }
+.header { height: 60px; background: var(--bg-panel); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 24px; }
+.setup-container { max-width: 600px; margin: 40px auto; background: var(--bg-panel); padding: 30px; border-radius: 12px; border: 1px solid var(--border); box-shadow: var(--shadow-md); }
+.form-input, .form-textarea { width: 100%; padding: 12px; margin-bottom: 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-input); }
+.btn-primary { background: var(--brand-color); color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; display: flex; align-items: center; gap: 5px; }
+.workspace { flex: 1; display: flex; overflow: hidden; position: relative; }
+.solution-stream { flex: 1; display: flex; flex-direction: column; background: var(--bg-app); }
+.problem-header-sticky { padding: 20px; background: var(--bg-panel); border-bottom: 1px solid var(--border); }
+.timeline { flex: 1; overflow-y: auto; padding: 20px 15%; padding-bottom: 150px; }
+.step-node { background: var(--bg-panel); border: 1px solid var(--border); border-radius: 12px; padding: 15px; margin-bottom: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+.step-reasoning { font-style: italic; color: var(--text-secondary); margin-bottom: 10px; padding-left: 10px; border-left: 3px solid var(--brand-color); }
+.step-content { background: var(--bg-input); padding: 10px; border-radius: 5px; font-family: monospace; }
+.feedback-box { margin-top: 15px; padding: 10px; background: #fffbeb; border: 1px solid #fcd34d; border-radius: 8px; display: flex; gap: 10px; }
+.input-dock { position: absolute; bottom: 0; left: 0; right: 0; background: var(--bg-panel); border-top: 1px solid var(--border); padding: 20px 15%; }
